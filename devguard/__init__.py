@@ -3,4 +3,4 @@ __version__ = "1.0.0"
 
 from .scanner import scan_project
 
-__all__ = ["scan_project", "__version__"]
+__all__ = ["__version__", "scan_project"]
