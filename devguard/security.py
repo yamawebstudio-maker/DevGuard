@@ -6,7 +6,7 @@ from pathlib import Path
 from typing import Any
 
 SECRET_PATTERNS = (
-    ("possible-api-key", re.compile(r"""(?i)\b(?:api[_-]?key|access[_-]?token)\b\s*[:=]\s*['"][A-Za-z0-9_\-]{12,}['"]""")),
+    ("possible-api-key", re.compile(r"""(?i)\b(?:api[_-]?key|access[_-]?token|token)\b\s*[:=]\s*['"][A-Za-z0-9_\-]{12,}['"]""")),
     ("possible-password", re.compile(r"""(?i)\bpassword\b\s*[:=]\s*['"][^'"]{4,}['"]""")),
     ("possible-secret", re.compile(r"""(?i)\b(?:secret|client_secret)\b\s*[:=]\s*['"][^'"]{8,}['"]""")),
     ("private-key-marker", re.compile(r"-----BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY-----")),
